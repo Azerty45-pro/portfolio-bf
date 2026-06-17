@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projet services réseau sur Debian de Bilal Falana">
+    <title>Services Debian | Portfolio B.F</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="en-tete-site">
+    <a class="logo" href="../index.html">B.F</a>
+    <button class="bouton-menu" aria-label="Ouvrir le menu">☰</button>
+    <nav class="menu-principal">
+        <a href="../index.html">Accueil</a>
+        <a href="../apropos.html">À propos</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
+    <button class="bouton-theme" type="button" aria-label="Changer le thème">☀️ Mode clair</button>
+</header>
+
+<main>
+
+<section class="introduction-page animation-defilement">
+    <p class="petit-titre">Projet universitaire</p>
+    <h1>Services réseau sur Debian</h1>
+    <p>Installation et test de services essentiels sur une machine virtuelle Debian.</p>
+</section>
+
+<section class="section-contenu detail-projet animation-defilement">
+    <div class="bloc-detail entete-projet-detail">
+        <h2>Projet - Services réseau : Web, FTP, DNS, Syslog, NTP et pare-feu</h2>
+        <div class="badges-projet">
+            <span>BUT1 · administration système</span>
+            <span>Debian · VirtualBox · Apache2</span>
+            <span>C1 / C3</span>
+        </div>
+    </div>
+
+    <div class="badges-projet">
+        <span>Linux</span>
+        <span>Services réseau</span>
+        <span>Sécurité</span>
+        <span>Virtualisation</span>
+    </div>
+
+    <div class="grille-detail-projet">
+        <div class="bloc-detail">
+            <h2>Contexte</h2>
+            <p>Dans ce projet, une machine virtuelle Debian sert de base pour déployer des services réseau. Le but est de passer d'une machine installée à un serveur réellement exploitable et vérifiable depuis le réseau.</p>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Objectif</h2>
+            <p>Installer et configurer des services essentiels : serveur web Apache2, service FTP, résolution DNS, synchronisation NTP, centralisation Syslog et règles de filtrage avec iptables.</p>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Outils & technologies</h2>
+            <ul>
+                <li>Debian et ligne de commande Linux</li>
+                <li>VirtualBox</li>
+                <li>Apache2</li>
+                <li>FTP, DNS, Syslog et NTP</li>
+                <li>iptables pour le filtrage réseau</li>
+                <li>Commandes de test : ping, systemctl, ip a, ss, navigateur web</li>
+            </ul>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Compétences BUT mobilisées</h2>
+            <ul>
+                <li>AC11.04 — Maîtriser les rôles des systèmes d'exploitation</li>
+                <li>AC11.06 — Installer un poste client ou serveur et expliquer la procédure</li>
+                <li>AC13.01 — Utiliser un système informatique et ses outils</li>
+                <li>CE1.02 — Respecter les principes fondamentaux de sécurité informatique</li>
+            </ul>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Déroulement</h2>
+            <ul>
+                <li>Configuration réseau de la VM Debian</li>
+                <li>Installation des paquets nécessaires</li>
+                <li>Validation d'Apache2 depuis un navigateur</li>
+                <li>Configuration et test du service FTP</li>
+                <li>Vérification de la résolution DNS</li>
+                <li>Validation de Syslog et NTP</li>
+                <li>Ajout de règles iptables et tests de connectivité</li>
+            </ul>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Difficultés rencontrées</h2>
+            <p>La difficulté était de comprendre où se trouvait le problème quand un service ne répondait pas : service arrêté, mauvaise adresse IP, DNS non fonctionnel, port bloqué ou règle de pare-feu trop restrictive.</p>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Solutions apportées</h2>
+            <p>J'ai appris à tester par étapes : vérifier l'état du service avec systemctl, contrôler l'adresse IP, tester localement, puis tester depuis une autre machine. Pour le pare-feu, j'ai noté les règles appliquées pour pouvoir revenir en arrière.</p>
+        </div>
+
+        <div class="bloc-detail">
+            <h2>Retour d'expérience</h2>
+            <p>Ce projet m'a permis de relier la partie réseau à la partie système. Un serveur ne se limite pas à installer un paquet : il faut vérifier son écoute, son accès réseau, sa sécurité et sa documentation.</p>
+        </div>
+    </div>
+
+    <div class="bloc-detail">
+        <h2>Ce que je referais différemment</h2>
+        <p>Je documenterais chaque service dans un tableau : rôle, port utilisé, fichier de configuration, commande de test et résultat attendu. Cela rendrait la maintenance plus simple.</p>
+    </div>
+</section>
+
+</main>
+
+<nav class="menu-projets-bas">
+    <a href="sae102.html">SAE 1.02</a>
+    <a href="sae103.html">SAE 1.03</a>
+    <a href="sae105.html">SAE 1.05</a>
+    <a href="toip.html">ToIP</a>
+    <a href="services-debian.html">Services Debian</a>
+</nav>
+
+<script src="../script.js"></script>
+</body>
+</html>

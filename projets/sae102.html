@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projet SAE 1.02 de Bilal Falana">
+    <title>SAE 1.02 | Portfolio B.F</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="en-tete-site">
+    <a class="logo" href="../index.html">B.F</a>
+    <button class="bouton-menu" aria-label="Ouvrir le menu">☰</button>
+    <nav class="menu-principal">
+        <a href="../index.html">Accueil</a>
+        <a href="../apropos.html">À propos</a>
+        <a href="../projets.html">Projets</a>
+        <a href="../cv.html">CV</a>
+        <a href="../contact.html">Contact</a>
+    </nav>
+    <button class="bouton-theme" type="button" aria-label="Changer le thème">☀️ Mode clair</button>
+</header>
+
+<main>
+
+<section class="introduction-page animation-defilement">
+    <p class="petit-titre">Projet universitaire</p>
+    <h1>SAE 1.02 - S'initier aux réseaux informatiques</h1>
+    <p>Infrastructure réseau de succursale avec VLAN, DHCP et routage inter-VLAN.</p>
+</section>
+
+<section class="section-contenu detail-projet animation-defilement">
+    <div class="bloc-detail">
+        <h2>Contexte</h2>
+        <p>La SAE 1.02 consistait à mettre en place le réseau d'une succursale d'entreprise. Le réseau devait accueillir plusieurs groupes d'utilisateurs séparés dans des VLAN : Direction, Utilisateurs, Serveurs et Administrateur.</p>
+    </div>
+<div class="bloc-detail">
+        <h2>Objectifs</h2>
+        <ul>
+            <li>Créer une architecture réseau propre avec un routeur, un commutateur, des VPC et un serveur Linux.</li>
+            <li>Mettre en place les VLAN 10, 20, 30 et 40.</li>
+            <li>Préparer un plan d'adressage IPv4 cohérent.</li>
+            <li>Configurer le DHCP et le routage inter-VLAN.</li>
+            <li>Tester la connectivité avec des commandes comme ping et show running-config.</li>
+        </ul>
+    </div>
+<div class="bloc-detail">
+        <h2>Architecture</h2>
+        <p>La maquette a été réalisée avec EVE-NG et des équipements Cisco : commutateur Catalyst 2960 et routeur Cisco 2811.</p><img class="image-projet" src="../images/sae102-topologie.png" alt="Topologie SAE 1.02">
+    </div>
+<div class="bloc-detail">
+        <h2>Technologies utilisées</h2>
+        <p>Cisco IOS, Cisco Catalyst 2960, Cisco 2811, EVE-NG, VLAN, DHCP, routage inter-VLAN, adressage IPv4, Linux serveur.</p>
+    </div>
+<div class="bloc-detail">
+        <h2>Difficultés rencontrées</h2>
+        <p>Les principales difficultés ont été le découpage des sous-réseaux, l'association correcte des ports aux VLAN et la vérification du routage entre les réseaux.</p>
+    </div>
+<div class="bloc-detail">
+        <h2>Résultats obtenus</h2>
+        <p>La maquette permet de séparer les groupes d'utilisateurs dans des VLAN différents et de tester la communication entre les réseaux avec le routeur.</p>
+    </div>
+<div class="bloc-detail">
+        <h2>Compétences BUT mobilisées</h2>
+        <ul>
+            <li>AC11.03 — Configurer les fonctions de base du réseau local.</li>
+            <li>AC11.05 — Identifier les dysfonctionnements du réseau local et savoir les signaler.</li>
+            <li>AC11.06 — Installer un poste client et expliquer la procédure mise en place.</li>
+            <li>CE1.01 — Choisir les solutions et technologies réseaux adaptées.</li>
+            <li>CE1.03 — Utiliser une approche rigoureuse pour résoudre les dysfonctionnements.</li>
+        </ul>
+    </div>
+<div class="bloc-detail">
+        <h2>Compétences développées</h2>
+        <ul>
+            <li>Configurer les fonctions de base d’un réseau local.</li>
+            <li>Comprendre le rôle d’un routeur et d’un commutateur.</li>
+            <li>Créer des VLAN et organiser un plan d’adressage IPv4.</li>
+            <li>Tester et dépanner une configuration réseau.</li>
+            <li>Documenter une configuration technique.</li>
+        </ul>
+    </div>
+<div class="liens-detail">
+        <a href="../documents/sae102-cahier-des-charges.pdf">📄 Cahier des charges</a>
+        <a href="../images/sae102-topologie.png">📷 Capture</a>
+    </div>
+</section>
+
+</main>
+
+<nav class="menu-projets-bas">
+    <a href="sae102.html">SAE 1.02</a>
+    <a href="sae103.html">SAE 1.03</a>
+    <a href="sae105.html">SAE 1.05</a>
+    <a href="toip.html">ToIP</a>
+    <a href="services-debian.html">Services Debian</a>
+</nav>
+
+<script src="../script.js"></script>
+</body>
+</html>

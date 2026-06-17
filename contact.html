@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page de contact de Bilal Falana">
+    <title>Contact | Portfolio B.F</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="en-tete-site">
+    <a class="logo" href="index.html">B.F</a>
+    <button class="bouton-menu" aria-label="Ouvrir le menu">☰</button>
+    <nav class="menu-principal">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="projets.html">Projets</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="bouton-theme" type="button" aria-label="Changer le thème">☀️ Mode clair</button>
+</header>
+
+<main>
+
+<section class="introduction-page animation-defilement">
+    <p class="petit-titre">Contact</p>
+    <h1>Me contacter</h1>
+    <p>Pour une alternance, un stage, un projet ou une opportunité liée aux réseaux et télécommunications.</p>
+</section>
+
+<section class="section-contenu mise-en-page-contact animation-defilement">
+    <form class="formulaire-contact">
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="nom" placeholder="Votre nom">
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="votre.email@example.com">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" placeholder="Votre message"></textarea>
+
+        <button class="bouton bouton-principal" type="submit">Envoyer</button>
+    </form>
+
+    <div class="carte-contact">
+        <h2>Coordonnées</h2>
+        <p><strong>Email :</strong> bilalfalana.pro@gmail.com</p>
+        <p><strong>GitHub :</strong> github.com/Azerty45-pro</p>
+        <p class="note">Le formulaire est visuel. Pour recevoir réellement des messages, il faudra ajouter un service externe ou du PHP.</p>
+    </div>
+</section>
+
+</main>
+
+<nav class="menu-projets-bas">
+    <a href="projets/sae102.html">SAE 1.02</a>
+    <a href="projets/sae103.html">SAE 1.03</a>
+    <a href="projets/sae105.html">SAE 1.05</a>
+    <a href="projets/toip.html">ToIP</a>
+    <a href="projets/services-debian.html">Services Debian</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>

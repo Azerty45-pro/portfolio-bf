@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projets universitaires de Bilal Falana en BUT Réseaux et Télécommunications">
+    <title>Projets | Portfolio B.F</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="en-tete-site">
+    <a class="logo" href="index.html">B.F</a>
+    <button class="bouton-menu" aria-label="Ouvrir le menu">☰</button>
+    <nav class="menu-principal">
+        <a href="index.html">Accueil</a>
+        <a href="apropos.html">À propos</a>
+        <a href="projets.html">Projets</a>
+        <a href="cv.html">CV</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+    <button class="bouton-theme" type="button" aria-label="Changer le thème">☀️ Mode clair</button>
+</header>
+
+<main>
+
+<section class="introduction-page animation-defilement">
+    <p class="petit-titre">Projets</p>
+    <h1>Mes projets universitaires</h1>
+    <p>
+        Voici les projets principaux réalisés en BUT Réseaux & Télécommunications.
+        Chaque page présente le contexte, les objectifs, les technologies utilisées et les compétences développées.
+    </p>
+</section>
+
+<section class="grille-projets">
+    <article class="carte-projet animation-defilement">
+        <div class="icone-projet">🌐</div>
+        <p class="categorie">Réseaux</p>
+        <h2>SAE 1.02 - S'initier aux réseaux informatiques</h2>
+        <p>Création d'une infrastructure de succursale avec VLAN, DHCP et routage inter-VLAN.</p>
+        <span class="etiquettes">Cisco, EVE-NG, VLAN, DHCP</span>
+        <a class="bouton bouton-petit" href="projets/sae102.html">Voir le projet</a>
+    </article>
+
+    <article class="carte-projet animation-defilement">
+        <div class="icone-projet">📡</div>
+        <p class="categorie">Wi-Fi</p>
+        <h2>SAE 1.03 - Découvrir un dispositif de transmission</h2>
+        <p>Projet de groupe sur le Wi-Fi. Ma contribution principale : simulation Packet Tracer.</p>
+        <span class="etiquettes">Packet Tracer, WLC, AP, Wi-Fi</span>
+        <a class="bouton bouton-petit" href="projets/sae103.html">Voir le projet</a>
+    </article>
+
+    <article class="carte-projet animation-defilement">
+        <div class="icone-projet">🐍</div>
+        <p class="categorie">Programmation</p>
+        <h2>SAE 1.05 - Traitement de données</h2>
+        <p>Outil Python pour analyser des fichiers volumineux, afficher les résultats et sécuriser la suppression.</p>
+        <span class="etiquettes">Python, JSON, PyQt5, PowerShell</span>
+        <a class="bouton bouton-petit" href="projets/sae105.html">Voir le projet</a>
+    </article>
+    <article class="carte-projet animation-defilement">
+        <div class="icone-projet">☎️</div>
+        <p class="categorie">ToIP</p>
+        <h2>Téléphonie IP - SIP, Linphone et Yealink</h2>
+        <p>Configuration de comptes SIP, tests d'appels entre logiciel et téléphone matériel, puis validation de la signalisation.</p>
+        <span class="etiquettes">SIP, Linphone, Yealink, ToIP</span>
+        <a class="bouton bouton-petit" href="projets/toip.html">Voir le projet</a>
+    </article>
+
+    <article class="carte-projet animation-defilement">
+        <div class="icone-projet">🖥️</div>
+        <p class="categorie">Systèmes</p>
+        <h2>Services réseau sur Debian</h2>
+        <p>Installation de services essentiels sur une VM Debian : Web, FTP, DNS, Syslog, NTP et règles de filtrage.</p>
+        <span class="etiquettes">Debian, Apache2, DNS, iptables</span>
+        <a class="bouton bouton-petit" href="projets/services-debian.html">Voir le projet</a>
+    </article>
+</section>
+
+<section class="section-contenu animation-defilement">
+    <h2 class="titre-section">Compétences BUT mobilisées dans mes projets</h2>
+    <div class="grille-cartes-simples">
+        <div class="carte-simple">
+            <h3>C1 - Administrer les réseaux et l’Internet</h3>
+            <p>Configuration d’un réseau local, adressage IPv4, VLAN, routage, services réseau et démarche de dépannage.</p>
+        </div>
+        <div class="carte-simple">
+            <h3>C2 - Connecter les entreprises et les usagers</h3>
+            <p>Découverte des transmissions, Wi-Fi, ToIP, mesures de signal et communication autour d’une solution technique.</p>
+        </div>
+        <div class="carte-simple">
+            <h3>C3 - Créer des outils informatiques pour les R&T</h3>
+            <p>Scripts Python, traitement de fichiers, JSON, interface graphique simple et documentation du travail réalisé.</p>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<nav class="menu-projets-bas">
+    <a href="projets/sae102.html">SAE 1.02</a>
+    <a href="projets/sae103.html">SAE 1.03</a>
+    <a href="projets/sae105.html">SAE 1.05</a>
+    <a href="projets/toip.html">ToIP</a>
+    <a href="projets/services-debian.html">Services Debian</a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
